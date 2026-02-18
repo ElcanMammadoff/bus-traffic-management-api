@@ -1,7 +1,7 @@
 import { Request, Response, NextFunction } from 'express';
 import { CreateBusDto, UpdateBusDto, CreateRouteDto, AssignBusDto } from '../types';
 
-import { db } from '../data/database';
+import { db } from '../data';
 
 interface ValidationError {
   field: string;

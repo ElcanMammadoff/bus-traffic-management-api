@@ -1,7 +1,7 @@
 import { Router, Request, Response } from 'express';
 import { busController } from '../controllers';
 import { CreateBusDto, UpdateBusDto, AssignBusDto } from '../types';
-import { validateCreateBus, validateUpdateBus, validateAssignBus } from '../middleware/validation';
+import { validateCreateBus, validateUpdateBus, validateAssignBus } from '../middleware';
 
 const router = Router();
 
