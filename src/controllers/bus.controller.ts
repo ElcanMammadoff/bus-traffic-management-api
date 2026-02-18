@@ -1,5 +1,5 @@
 import { v4 as uuidv4 } from 'uuid';
-import { db } from '../data/database';
+import { db } from '../data';
 import { Bus, CreateBusDto, UpdateBusDto } from '../types';
 
 export class BusController {
