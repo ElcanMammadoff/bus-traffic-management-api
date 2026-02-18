@@ -1,6 +1,6 @@
 import request from 'supertest';
 import app from '../src/app';
-import { db } from '../src/data/database';
+import { db } from '../src/data';
 
 describe('Bus API', () => {
   beforeEach(() => {
